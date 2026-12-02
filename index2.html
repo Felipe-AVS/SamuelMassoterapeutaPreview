@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <meta name="description"
-    content="Samuel Massoterapia — massoterapia com tempo e presença, em Itu. Nuru, Deva Nishok Sensitive, terapêutica, ayurvédica, relaxante, terapia xamânica com sananga e planos mensais.">
+    content="Samuel Massoterapia — massoterapia com tempo e presença. Nuru, Deva Nishok Sensitive, terapêutica, ayurvédica, relaxante, terapia xamânica com sananga, terapias em casal e atendimento em domicílio.">
 
   <title>Samuel Massoterapia — Respire fundo. Volte a si.</title>
 
@@ -30,6 +30,10 @@
       --muted: #666A56;
       --line: #E3E6D4;
       --wa: #25D366;
+
+      --space-section: 88px;
+      --space-block: 48px;
+      --space-title: 20px;
     }
 
     * {
@@ -54,7 +58,7 @@
       font-family: "Cormorant Garamond", Georgia, serif;
       font-weight: 400;
       line-height: 1.1;
-      margin: 0 0 24px;
+      margin: 0 0 var(--space-title);
     }
 
     h1 {
@@ -86,7 +90,7 @@
     }
 
     section {
-      padding: 88px 0;
+      padding: var(--space-section) 0;
     }
 
     .eyebrow {
@@ -94,12 +98,13 @@
       letter-spacing: .16em;
       text-transform: uppercase;
       color: var(--muted);
-      margin-bottom: 20px;
+      margin: 0 0 16px;
     }
 
     .lead {
       font-size: 18px;
       color: var(--muted);
+      margin: 0 0 var(--space-block);
     }
 
     /* Banner */
@@ -144,16 +149,13 @@
     .hero .lead {
       color: rgba(255, 255, 255, .9);
       max-width: 42ch;
+      margin: 0;
     }
 
     /* Sobre */
 
-    .bio p {
-      font-size: 16px;
-    }
-
     .assinatura {
-      margin-top: 28px;
+      margin: 28px 0 0;
       color: var(--ink);
     }
 
@@ -193,13 +195,17 @@
       color: var(--olive-mint);
     }
 
-    /* Experiências */
+    /* Itens com imagem circular */
 
-    #experiencias .wrap {
+    #experiencias .wrap,
+    #casal .wrap,
+    #clinicas .wrap {
       max-width: 1000px;
     }
 
-    #experiencias .exp-item {
+    .exp-item,
+    .casal-item,
+    .clinica-item {
       display: flex;
       align-items: center;
       gap: clamp(35px, 7vw, 90px);
@@ -207,11 +213,15 @@
       border-top: 1px solid var(--line);
     }
 
-    #experiencias .exp-item:last-child {
+    .exp-item:last-child,
+    .casal-item:last-child,
+    .clinica-item:last-child {
       border-bottom: 1px solid var(--line);
     }
 
-    #experiencias .exp-item:nth-of-type(even) {
+    .exp-item:nth-of-type(even),
+    .casal-item:nth-of-type(even),
+    .clinica-item:nth-of-type(even) {
       flex-direction: row-reverse;
     }
 
@@ -242,12 +252,13 @@
       flex: 1;
     }
 
-    .exp-title {
+    .exp-title,
+    .plano-titulo {
       font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: clamp(28px, 3vw, 36px);
+      font-size: clamp(28px, 3vw, 34px);
       line-height: 1.2;
       color: var(--olive-dark);
-      margin-bottom: 14px;
+      margin: 0 0 12px;
     }
 
     .exp-subtitle {
@@ -255,7 +266,7 @@
       letter-spacing: .08em;
       text-transform: uppercase;
       color: var(--olive);
-      margin-bottom: 12px;
+      margin: 0 0 12px;
     }
 
     .exp-content p {
@@ -274,13 +285,34 @@
       font-style: italic;
     }
 
+    .exp-content ul {
+      margin: 12px 0 0;
+      padding-left: 18px;
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .exp-content li {
+      margin-bottom: 6px;
+    }
+
+    .clinica-item .exp-title {
+      margin-bottom: 8px;
+    }
+
+    /* Casal */
+
+    .casal {
+      border-top: 2px solid var(--olive);
+    }
+
     /* Planos */
 
     .planos-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 20px;
-      margin-top: 40px;
+      margin-top: 8px;
     }
 
     .plano {
@@ -288,13 +320,6 @@
       border-radius: 20px;
       padding: 32px 28px;
       background: var(--sand);
-    }
-
-    .plano-titulo {
-      font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: 28px;
-      color: var(--olive-dark);
-      margin-bottom: 8px;
     }
 
     .plano-preco {
@@ -319,6 +344,77 @@
 
     .plano li {
       margin-bottom: 6px;
+    }
+
+    /* Faixas oliva e branco */
+
+    .faixa-oliva {
+      background: var(--olive);
+      color: #fff;
+    }
+
+    .faixa-oliva h2 {
+      color: #fff;
+    }
+
+    .faixa-oliva h2 em {
+      color: var(--olive-mint);
+    }
+
+    .faixa-oliva .eyebrow {
+      color: var(--olive-mint);
+    }
+
+    .faixa-oliva .lead,
+    .faixa-oliva .plano-condicao,
+    .faixa-oliva .plano ul {
+      color: rgba(255, 255, 255, .85);
+    }
+
+    .faixa-oliva .plano {
+      background: var(--olive-dark);
+      border-color: var(--olive-dark);
+    }
+
+    .faixa-oliva .plano-titulo {
+      color: #fff;
+    }
+
+    .faixa-oliva .plano-preco {
+      color: var(--olive-mint);
+    }
+
+    /* Balão de domicílio */
+
+    .centro {
+      text-align: center;
+    }
+
+    .domicilio-balao {
+      display: inline-block;
+      max-width: 520px;
+      margin: 32px auto 0;
+      padding: 18px 28px;
+      background: var(--sand);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--olive-dark);
+      font-size: 16px;
+      line-height: 1.6;
+      position: relative;
+    }
+
+    .domicilio-balao::after {
+      content: "";
+      position: absolute;
+      bottom: -9px;
+      left: 50%;
+      width: 16px;
+      height: 16px;
+      background: var(--sand);
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      transform: translateX(-50%) rotate(45deg);
     }
 
     /* Contato */
@@ -375,6 +471,31 @@
       color: var(--muted);
     }
 
+    .footer-link {
+      font-size: 18px;
+    }
+
+    .faixa-oliva .wa {
+  background: #fff;
+  color: var(--olive-dark);
+}
+
+.faixa-oliva .wa:hover {
+  background: var(--olive-mint);
+}
+
+.faixa-oliva .wa-icon {
+  fill: var(--wa);
+}
+
+.faixa-oliva .info p {
+  color: rgba(255, 255, 255, .85);
+}
+
+.faixa-oliva .info {
+  color: rgba(255, 255, 255, .85);
+}
+
     /* Responsividade */
 
     @media (max-width: 650px) {
@@ -384,8 +505,12 @@
         padding: 96px 0 72px;
       }
 
-      #experiencias .exp-item,
-      #experiencias .exp-item:nth-of-type(even) {
+      .exp-item,
+      .exp-item:nth-of-type(even),
+      .casal-item,
+      .casal-item:nth-of-type(even),
+      .clinica-item,
+      .clinica-item:nth-of-type(even) {
         flex-direction: column;
         gap: 30px;
         text-align: center;
@@ -398,7 +523,8 @@
         height: 210px;
       }
 
-      .exp-title {
+      .exp-title,
+      .plano-titulo {
         font-size: 30px;
       }
 
@@ -406,12 +532,13 @@
         font-size: 14px;
       }
 
-      .planos-grid {
-        grid-template-columns: 1fr;
-      }
-
+      .exp-content ul,
       .plano ul {
         text-align: left;
+      }
+
+      .planos-grid {
+        grid-template-columns: 1fr;
       }
 
     }
@@ -487,7 +614,7 @@
 
     <!-- FRASE DE DESTAQUE -->
 
-    <section class="pausa">
+    <section class="pausa faixa-oliva">
       <div class="wrap">
 
         <blockquote>
@@ -503,7 +630,7 @@
 
     <!-- EXPERIÊNCIAS -->
 
-    <section id="experiencias" style="padding-top: 88px;">
+    <section id="experiencias">
       <div class="wrap">
 
         <p class="eyebrow">Experiências</p>
@@ -683,20 +810,89 @@
             </div>
 
             <p>
-              A ayahuasca é uma medicina sagrada da floresta, presente em tradições ancestrais e caminhos espirituais de
-              diferentes povos.
-              Uma experiência de conexão interior, introspecção e autoconhecimento.
+              Uma experiência de conexão interior e autoconhecimento.
             </p>
+
             <p>
-              A prática com microdoses de ayahuasca propõe um momento de observação e contato consigo mesmo,
-              em um ambiente acolhedor, com atenção à individualidade, ao equilíbrio emocional e à experiência pessoal.
+              Um convite à introspecção, à pausa e à escuta interior,
+              respeitando a individualidade e o tempo de cada pessoa.
             </p>
+
             <p>
-              É um convite à pausa, à reflexão e à escuta interior, respeitando o tempo, os limites e a história de cada
-              pessoa.
-              Cuidado, responsabilidade e respeito são fundamentais em todo o processo, com avaliação prévia de saúde,
-              orientação adequada e atenção às possíveis contraindicações e interações medicamentosas.
+              Acolhimento, responsabilidade e cuidado são fundamentais,
+              com avaliação prévia de saúde e atenção às possíveis
+              contraindicações e interações medicamentosas.
             </p>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- CASAL -->
+
+    <section id="casal" class="casal">
+      <div class="wrap">
+
+        <p class="eyebrow">Para casais</p>
+
+        <h2>
+          Cuidar e ser <em>cuidado,</em> juntos.
+        </h2>
+
+        <p class="lead">
+          Terapias em casal, simultaneamente, para cuidar de quem você ama
+          e ser cuidado ao mesmo tempo.
+        </p>
+
+
+        <!-- Terapias em casal -->
+
+        <div class="casal-item">
+
+          <div class="exp-image">
+            <img src="./relaxante.jpeg" alt="Terapias em casal" loading="lazy">
+          </div>
+
+          <div class="exp-content">
+
+            <div class="exp-title">Terapias em casal</div>
+
+            <p>
+              Massagem relaxante e terapêutica, realizadas ao mesmo tempo,
+              para cuidar de quem você ama e ser cuidado.
+            </p>
+
+            <ul>
+              <li>Planos mensais</li>
+              <li>Atendimento avulso</li>
+            </ul>
+
+            <p class="exp-note">Consulte a disponibilidade dos terapeutas.</p>
+
+          </div>
+        </div>
+
+
+        <!-- Terapias xamânicas para casais -->
+
+        <div class="casal-item">
+
+          <div class="exp-image">
+            <img src="./sananga.jpeg" alt="Terapias xamânicas para casais" loading="lazy">
+          </div>
+
+          <div class="exp-content">
+
+            <div class="exp-title">Terapias xamânicas para casais</div>
+
+            <p>Tratamento com as sagradas medicinas da floresta.</p>
+
+            <ul>
+              <li>Aplicação de sananga</li>
+            </ul>
 
           </div>
         </div>
@@ -707,7 +903,7 @@
 
     <!-- PLANOS MENSAIS -->
 
-    <section id="planos" style="padding-top: 0;">
+    <section id="planos" class="faixa-oliva">
       <div class="wrap">
 
         <p class="eyebrow">Planos mensais</p>
@@ -761,9 +957,86 @@
     </section>
 
 
+    <!-- CLÍNICAS PARCEIRAS -->
+
+    <section id="clinicas">
+      <div class="wrap">
+
+        <p class="eyebrow">Onde atendo</p>
+
+        <h2>
+          Clínicas <em>parceiras.</em>
+        </h2>
+
+
+        <!-- Persona -->
+
+        <div class="clinica-item">
+
+          <div class="exp-image">
+            <img src="./persona.jpeg" alt="Persona Espaço Multiplicar" loading="lazy">
+          </div>
+
+          <div class="exp-content">
+
+            <div class="exp-title">Persona Espaço Multiplicar</div>
+
+            <p>1 - Rua Rui Barbosa, 1639 – Vila São Francisco – Salto/SP</p>
+            <p>2 - Rua Portugal, 395 – Jd Celani – Salto/SP</p>
+
+          </div>
+        </div>
+
+
+        <!-- Espaço Viana Salto -->
+
+        <div class="clinica-item">
+
+          <div class="exp-image">
+            <img src="./viana.jpg" alt="Espaço Viana Salto" loading="lazy">
+          </div>
+
+          <div class="exp-content">
+
+            <div class="exp-title">Espaço Viana · Salto</div>
+
+            <p>Av. Dom Pedro II 131, Centro, Salto</p>
+
+          </div>
+        </div>
+
+
+        <!-- Espaço Viana Indaiatuba -->
+
+        <div class="clinica-item">
+
+          <div class="exp-image">
+            <img src="./viana.jpg" alt="Espaço Viana Indaiatuba" loading="lazy">
+          </div>
+
+          <div class="exp-content">
+
+            <div class="exp-title">Espaço Viana · Indaiatuba</div>
+
+            <p>1 - R. Tuiutí 504, Centro, Indaiatuba</p>
+            <p>2 - R. Tuiutí 511, Centro, Indaiatuba</p>
+
+          </div>
+        </div>
+
+        <div class="centro">
+          <p class="domicilio-balao">
+            Atendimento em domicílio na região de Salto, Itu, Indaiatuba e Sorocaba.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
     <!-- CONTATO -->
 
-    <section id="contato" style="padding-top: 0;">
+    <section id="contato" class="faixa-oliva">
       <div class="wrap">
 
         <p class="eyebrow">Agendamento</p>
@@ -773,7 +1046,7 @@
         </h2>
 
         <p class="lead">
-          Sessões em consultório próprio no Centro de Itu,
+          Atendimentos nas clínicas parceiras e em domicílio,
           de terça a sábado, das 9h às 19h.
         </p>
 
@@ -789,7 +1062,6 @@
         </a>
 
         <div class="info">
-          <p>Rua Harmonia, 000, Centro, Itu</p>
           <p>Instagram: @samuelmassoterapia</p>
           <p>E-mail: oi@samuelmassoterapia.com.br</p>
         </div>
@@ -803,7 +1075,7 @@
   <!-- RODAPÉ -->
 
   <footer>
-    <a href="https://www.instagram.com/savioli.tecnologia/" target="_blank" rel="noopener" style="font-size: 18px;">
+    <a href="https://www.instagram.com/savioli.tecnologia/" target="_blank" rel="noopener" class="footer-link">
       Desenvolvido por Savioli Tecnologia
     </a>
   </footer>
