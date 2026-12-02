@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <meta name="description"
-    content="Samuel Massoterapia — massoterapia com tempo e presença, em Itu. Nuru, Deva Nisho Sensitive, terapêutica, ayurvédica, relaxante, sananga e planos mensais.">
+    content="Samuel Massoterapia — massoterapia com tempo e presença, em Itu. Nuru, Deva Nishok Sensitive, terapêutica, ayurvédica, relaxante, terapia xamânica com sananga e planos mensais.">
 
   <title>Samuel Massoterapia — Respire fundo. Volte a si.</title>
 
@@ -110,9 +110,7 @@
       display: flex;
       align-items: center;
       padding: 120px 0 96px;
-
       background-image: url("https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1800&q=85");
-
       background-size: cover;
       background-position: center;
       color: #fff;
@@ -149,6 +147,10 @@
     }
 
     /* Sobre */
+
+    .bio p {
+      font-size: 16px;
+    }
 
     .assinatura {
       margin-top: 28px;
@@ -209,13 +211,9 @@
       border-bottom: 1px solid var(--line);
     }
 
-    /* Alternância entre imagem e texto */
-
     #experiencias .exp-item:nth-of-type(even) {
       flex-direction: row-reverse;
     }
-
-    /* Imagens circulares */
 
     .exp-image {
       flex: 0 0 260px;
@@ -252,6 +250,14 @@
       margin-bottom: 14px;
     }
 
+    .exp-subtitle {
+      font-size: 14px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--olive);
+      margin-bottom: 12px;
+    }
+
     .exp-content p {
       font-size: 15px;
       line-height: 1.9;
@@ -261,6 +267,11 @@
 
     .exp-content p+p {
       margin-top: 12px;
+    }
+
+    .exp-note {
+      font-size: 13px;
+      font-style: italic;
     }
 
     /* Planos */
@@ -286,10 +297,28 @@
       margin-bottom: 8px;
     }
 
-    .plano p {
+    .plano-preco {
+      font-size: 22px;
+      font-weight: 500;
+      color: var(--olive);
+      margin-bottom: 4px;
+    }
+
+    .plano-condicao {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .plano ul {
+      margin: 0;
+      padding-left: 18px;
       font-size: 15px;
       color: var(--muted);
-      margin: 0;
+    }
+
+    .plano li {
+      margin-bottom: 6px;
     }
 
     /* Contato */
@@ -299,17 +328,13 @@
       align-items: center;
       justify-content: center;
       gap: 12px;
-
       background: var(--olive);
       color: #fff;
-
       padding: 18px 28px;
       border-radius: 999px;
-
       font-size: 16px;
       font-weight: 500;
       text-decoration: none;
-
       margin-top: 32px;
       transition: background .3s ease, transform .3s ease;
     }
@@ -385,6 +410,10 @@
         grid-template-columns: 1fr;
       }
 
+      .plano ul {
+        text-align: left;
+      }
+
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -429,30 +458,27 @@
     <!-- SOBRE -->
 
     <section id="sobre">
-      <div class="wrap">
+      <div class="wrap bio">
 
         <p class="eyebrow">Sobre</p>
 
         <h2>
-          Um respiro no meio da vida <em>corrida.</em>
+          Cuidado com <em>compreensão e presença.</em>
         </h2>
 
         <p>
-          Meu trabalho começa antes do primeiro toque:
-          na conversa, na escuta e no tempo que cada corpo
-          precisa para se entregar. Sem pressa, sem protocolo
-          engessado, só presença.
+          Terapeuta formado em Reiki Xamânico Estelar e em Massagens Terapêuticas,
+          com formação em Massagem Tântrica pelos métodos Deva Nishok, Sensitive e Nuru.
         </p>
 
         <p>
-          O consultório é um lugar de pausa: luz baixa,
-          som ambiente e temperatura morna. Aqui, você não
-          precisa performar nada. Só respirar.
+          Atuo há 7 anos com compreensão, aceitação, cura, liberação e
+          expansão da consciência.
         </p>
 
         <p class="assinatura">
           <strong>Samuel</strong><br>
-          <span>Massoterapeuta · 12 anos de prática</span>
+          <span>Massoterapeuta · 7 anos de atuação</span>
         </p>
 
       </div>
@@ -501,38 +527,37 @@
             <div class="exp-title">Nuru</div>
 
             <p>
-              Massagem sensual de origem japonesa, com contato
-              corporal contínuo e uso de gel especial de alta
-              deslizância. O termo "nuru" significa
-              "escorregadio" em japonês.
+              Técnica de massagem sensual de origem japonesa, caracterizada
+              pelo contato corpo a corpo contínuo e pelo uso de um gel
+              especial bem escorregadio. O termo "nuru" significa
+              "escorregadio" ou "viscoso" em japonês.
             </p>
 
             <p>
-              Envolve deslizamentos do corpo e das mãos sobre a pele,
-              com foco em estímulos sensoriais e relaxamento.
+              Envolve deslizamentos do corpo e das mãos sobre a pele de quem
+              recebe, com foco em estímulos sensoriais e relaxamento.
             </p>
 
             <p>
-              Combinados, vestimentas e limites da sessão variam
-              conforme o profissional e exigem consentimento e
-              respeito mútuo.
+              Os combinados, vestimentas e limites da sessão variam conforme
+              o profissional e exigem consentimento e respeito mútuo.
             </p>
 
           </div>
         </div>
 
 
-        <!-- DEVA NISHO -->
+        <!-- DEVA NISHOK -->
 
         <div class="exp-item">
 
           <div class="exp-image">
-            <img src="./devanishok.jpeg" alt="Massagem relaxante Deva Nisho Sensitive" loading="lazy">
+            <img src="./devanishok.jpeg" alt="Massagem relaxante Deva Nishok Sensitive" loading="lazy">
           </div>
 
           <div class="exp-content">
 
-            <div class="exp-title">Deva Nisho Sensitive e Shock</div>
+            <div class="exp-title">Deva Nishok Sensitive</div>
 
             <p>
               Toques leves que trabalham a bioeletricidade da pele,
@@ -556,9 +581,8 @@
             <div class="exp-title">Terapêutica</div>
 
             <p>
-              Massagem com óleos essenciais, trabalhando a
-              respiração correta e o relaxamento através
-              da cognição.
+              Massagem com óleos essenciais, trabalhando a respiração correta
+              e o relaxamento através da cognição.
             </p>
 
           </div>
@@ -579,10 +603,9 @@
             <div class="exp-title">Ayurvédica</div>
 
             <p>
-              Massagem que integra manobras profundas de
-              deslizamento, alongamentos e aplicações de
-              óleos vegetais mornos para equilibrar o corpo
-              e a mente.
+              Massagem que integra manobras profundas de deslizamento,
+              alongamentos e aplicações de óleos vegetais mornos para
+              equilibrar o corpo e a mente.
             </p>
 
           </div>
@@ -599,15 +622,12 @@
 
           <div class="exp-content">
 
-            <div class="exp-title">
-              Relaxante, desportiva ou terapêutica
-            </div>
+            <div class="exp-title">Relaxante, desportiva ou terapêutica</div>
 
             <p>
-              Massagem com toques firmes em pontos de tensão
-              causados por má postura, exercícios repetitivos
-              no trabalho ou para evitar o agravamento de
-              contusões causadas por esportes de impacto e
+              Massagem com toques firmes em pontos de tensão causados por
+              má postura, exercícios repetitivos no trabalho, ou para evitar
+              o agravamento de contusões causadas por esportes de impacto e
               exercícios de academia.
             </p>
 
@@ -625,13 +645,26 @@
 
           <div class="exp-content">
 
-            <div class="exp-title">Terapia xamânica com sananga</div>
+            <div class="exp-title">Terapia xamânica: Sananga</div>
+
+            <p class="exp-subtitle">Colírio indígena</p>
 
             <p>
-              Prática tradicional de povos indígenas da Amazônia, que aplica
-              um colírio extraído de raízes para limpeza energética e
-              equilíbrio. A experiência é guiada com atenção ao corpo e
-              à respiração, em um ritual de cuidado e presença.
+              A sananga é uma medicina sagrada da floresta, uma preparação tradicional indígena da Amazônia,
+              geralmente feita da raiz ou casca da raiz de plantas do gênero
+              Tabernaemontana, como Tabernaemontana undulata ou
+              Tabernaemontana sananho, aplicada nos olhos como colírio.
+            </p>
+            <p>
+              Povos indígenas da Amazônia utilizam a sananga para buscar foco
+              visual, aliviar dores de cabeça e promover limpeza espiritual
+              ou clareza mental, inclusive em rituais.
+            </p>
+            <p class="exp-note">
+              Evidências: há estudos laboratoriais preliminares sobre a
+              atividade antimicrobiana de extratos, mas ainda faltam
+              evidências clínicas robustas sobre segurança e eficácia ocular
+              em humanos.
             </p>
 
           </div>
@@ -650,26 +683,25 @@
             </div>
 
             <p>
-              Uma experiência de conexão interior e autoconhecimento.
+              A ayahuasca é uma medicina sagrada da floresta, presente em tradições ancestrais e caminhos espirituais de
+              diferentes povos.
+              Uma experiência de conexão interior, introspecção e autoconhecimento.
             </p>
-
             <p>
-              Um convite à introspecção, à pausa e à escuta interior,
-              respeitando a individualidade e o tempo de cada pessoa.
+              A prática com microdoses de ayahuasca propõe um momento de observação e contato consigo mesmo,
+              em um ambiente acolhedor, com atenção à individualidade, ao equilíbrio emocional e à experiência pessoal.
             </p>
-
             <p>
-              Acolhimento, responsabilidade e cuidado são fundamentais,
-              com avaliação prévia de saúde e atenção às possíveis
-              contraindicações e interações medicamentosas.
+              É um convite à pausa, à reflexão e à escuta interior, respeitando o tempo, os limites e a história de cada
+              pessoa.
+              Cuidado, responsabilidade e respeito são fundamentais em todo o processo, com avaliação prévia de saúde,
+              orientação adequada e atenção às possíveis contraindicações e interações medicamentosas.
             </p>
 
           </div>
         </div>
 
       </div>
-
-
     </section>
 
 
@@ -686,20 +718,41 @@
 
         <p class="lead">
           Para quem quer manter o corpo e a mente em equilíbrio ao longo do mês,
-          ofereço planos mensais de massagem e terapias, com sessões
-          combinadas de acordo com a sua rotina.
+          com sessões combinadas de acordo com a sua rotina.
         </p>
 
         <div class="planos-grid">
 
           <div class="plano">
-            <div class="plano-titulo">Plano mensal de massagem</div>
-            <p>Sessões regulares de massagem escolhidas entre as técnicas do site.</p>
+            <div class="plano-titulo">Massagem relaxante ou terapêutica</div>
+            <div class="plano-preco">R$350,00</div>
+            <div class="plano-condicao">Crédito parcelado em 2x</div>
+            <ul>
+              <li>4 massagens relaxantes ou terapêuticas no mês</li>
+              <li>Duração de 40 min por sessão</li>
+            </ul>
           </div>
 
           <div class="plano">
-            <div class="plano-titulo">Plano mensal de terapias</div>
-            <p>Acompanhamento contínuo com terapias complementares, combinado com você.</p>
+            <div class="plano-titulo">Terapia xamânica da sananga</div>
+            <div class="plano-preco">R$320,00 / mês</div>
+            <div class="plano-condicao">Mensal</div>
+            <ul>
+              <li>4 aplicações, sendo 1 por semana</li>
+              <li>Foco em questões ligadas à visão (percepção) e aos sentimentos (aceitação e liberação)</li>
+              <li>Viagem xamânica guiada a ancestrais</li>
+              <li>Constelação familiar xamânica</li>
+            </ul>
+          </div>
+
+          <div class="plano">
+            <div class="plano-titulo">Massagem relaxante + tântrica</div>
+            <div class="plano-preco">R$450,00</div>
+            <div class="plano-condicao">Crédito parcelado em 2x</div>
+            <ul>
+              <li>4 sessões no mês</li>
+              <li>Duração de 45 min por sessão</li>
+            </ul>
           </div>
 
         </div>
@@ -727,10 +780,8 @@
         <a id="whatsapp" class="wa" href="#" aria-label="Agendar sessão pelo WhatsApp com Samuel">
 
           <svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true">
-
             <path
               d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
-
           </svg>
 
           Agendar pelo WhatsApp
@@ -753,9 +804,7 @@
 
   <footer>
     <a href="https://www.instagram.com/savioli.tecnologia/" target="_blank" rel="noopener" style="font-size: 18px;">
-
       Desenvolvido por Savioli Tecnologia
-
     </a>
   </footer>
 
@@ -763,21 +812,14 @@
   <!-- WHATSAPP -->
 
   <script>
-
     // Troque pelo número real: 55 + DDD + número
-
     const WHATSAPP_NUMBER = "5511954065867";
-
     const MSG = "Oi, Samuel! Vim pelo site e quero agendar uma sessão de massoterapia.";
 
     const wa = document.getElementById("whatsapp");
-
     wa.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(MSG)}`;
-
     wa.target = "_blank";
-
     wa.rel = "noopener noreferrer";
-
   </script>
 
 </body>
